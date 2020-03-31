@@ -3,14 +3,14 @@
       users: {
        1: {
          id: 1,
-         email: "user1@gmail.com",
+         email: "user1@email.com",
          createdEvents: [1],
          eventRegistrations: [2],
          likedEvents: [2]
         },
        2: {
          id: 2,
-         email: "user2@gmail.com",
+         email: "user2@email.com",
          createdEvents: [2],
          eventRegistrations: [1],
          likedEvents: [1]
@@ -75,7 +75,7 @@
         }
       
        },
-      eventLikes: {
+      bookmarks: {
        1: {
          id: 1,
          userId: 1,

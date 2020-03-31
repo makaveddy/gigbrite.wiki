@@ -5,3 +5,4 @@ Welcome to the gigbrite wiki!
 
 * [MVP list](https://github.com/makaveddy/gigbrite/wiki/MVP-List)
 * [Schema](https://github.com/makaveddy/gigbrite/wiki/Schema)
+* [Sample State](https://github.com/makaveddy/gigbrite/wiki/Sample-State)

@@ -1,27 +1,29 @@
-# USERS
+# HTML
+* `GET /StaticPagesController#root`
+# API Endpoints
+## `users`
+* `GET /api/users` - returns the user information of displayed events. 
+* `POST api/users` - sign up. 
 
-* GET /api/users 
-* POST api/users 
+## `session`
 
-# SESSION
+* `POST /api/session` - log in.
+* `DELETE /api/session` - log out. 
 
-* GET /api/session 
-* DELETE /api/session 
+## `events`
 
-# EVENTS
+* `GET api/events` - returns all events.
+* `GET api/events/:id` - returns an event.
+* `POST api/events/` - creates an event.
+* `PATCH api/events/:id` - edits an event.
+* `DELETE api/events/:id` - removes an event.
 
-* GET api/events 
-* GET api/events/:id 
-* POST api/events/ 
-* PATCH api/events/:id 
-* DELETE api/events/:id 
+## `event_registrations`
 
-# REGISTRATIONS
+* `POST api/events/:event_id/registrations` - registers to an event.
+* `DELETE api/events/:event_id/registrations` - removes registration to an event.
 
-* POST api/events/:event_id/registrations
-* DELETE api/events/:event_id/registrations
+## `bookmarks`
 
-# BOOKMARKS
-
-* POST api/events/:event_id/bookmark
-* DELETE api/events/:event_id/bookmark
+* `POST api/events/:event_id/bookmark` - creates a bookmark to an event.
+* `DELETE api/events/:event_id/bookmark` - removes a bookmark from an event.

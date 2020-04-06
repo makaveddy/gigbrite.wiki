@@ -15,4 +15,4 @@ Gigbrite, an eventbrite clone, is an online ticket box office. It allows users t
 * Any user can sort events by categories to view.
 ## 6. Bookmark Events(04/14/2020, 2 days)
 * Logged in users can bookmark events to their account so they can access later. 
-## 7. Created ReadMe(04/17/2020, 1 day)
+## 7. Created ReadMe(04/17/2020, 0.5 day)

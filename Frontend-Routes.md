@@ -25,3 +25,7 @@ The following routes, defined in App, will render components between NavBar and 
     * `EventShow`
 * `/events/:eventId/edit`
     * `EventForm`
+* `/users/:userId/bookmarks`
+    * `BookmarkIndex`
+* `/users/:userId/bookmarks/:bookmarkId`
+    * `BookmarkShow`

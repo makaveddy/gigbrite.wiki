@@ -4,17 +4,21 @@
       users: {
        1: {
          id: 1,
+         first_name: "peter",
+         last_name: "parker",
          email: "user1@email.com",
-         createdEvents: [1],
-         eventRegistrations: [2],
-         likedEvents: [2]
+         createdEventIds: [1],
+         eventRegistrationIds: [2],
+         bookmarkedEventIds: [2]
         },
        2: {
          id: 2,
+         first_name: "bruce",
+         last_name: "banner",
          email: "user2@email.com",
-         createdEvents: [2],
-         eventRegistrations: [1],
-         likedEvents: [1]
+         createdEventIds: [2],
+         eventRegistrationIds: [1],
+         bookmarkedEventIds: [1]
         }
        },
       events: {
@@ -40,42 +44,7 @@
         }
       
        },
-      eventRegistrations: {
-       1: {
-         id: 1,
-         eventId: 1,
-         userId: 2
-        },
-       2: {
-         id: 2,
-         eventId: 2,
-         userId: 1
-        }
-       },
-      eventCategories: {
-       1: {
-         id: 1,
-         categoryName: "convention",
-        },
-       2: {
-         id: 2,
-         categoryName: "Food/drinks",
-        }
-       
-       },
-      eventCategorizations: {
-       1: {
-         id: 1,
-         categoryId: 1,
-         eventId: 1
-        },
-       2: {
-         id: 2,
-         categoryId: 2,
-         eventId: 2
-        }
       
-       },
       bookmarks: {
        1: {
          id: 1,
